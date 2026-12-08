@@ -4,6 +4,8 @@ Small, runnable examples for [OpenData Best](https://x402.opendata.best) data en
 
 Every endpoint answers an unpaid request with HTTP 402 and a price quote. You can read the quote for free, decide, and only then pay. Calls that return 0 rows or fail are never charged. With the `upto` scheme you pay only for rows actually delivered.
 
+A weekly write-up that uses these scripts: [x402 weekly](https://kaneliu120.github.io/x402-weekly/).
+
 ## Scripts
 
 | File | What it does | Status |
