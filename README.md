@@ -1,6 +1,6 @@
 # opendata-x402-examples
 
-Small, runnable examples for [OpenData Best](https://x402.opendata.best) data endpoints that are paid per row over [x402](https://x402.org).
+Small, runnable examples for [OpenData Shop](https://x402.opendata.best) data endpoints that are paid per row over [x402](https://x402.org).
 
 Every endpoint answers an unpaid request with HTTP 402 and a price quote. You can read the quote for free, decide, and only then pay. Calls that return 0 rows or fail are never charged. With the `upto` scheme you pay only for rows actually delivered.
 
