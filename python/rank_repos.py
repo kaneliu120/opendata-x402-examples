@@ -57,7 +57,12 @@ def main() -> int:
               f"{created.date().isoformat() if created else '-':<10} {rate}")
 
     if args.public_out:
-        public = [{k: row.get(k) for k in PUBLIC_FIELDS if k in row} for row in repos]
+        public = []
+        for row in repos:
+            item = {k: row.get(k) for k in PUBLIC_FIELDS if k in row}
+            if row.get("html_url"):
+                item["url"] = row["html_url"]
+            public.append(item)
         with open(args.public_out, "w", encoding="utf-8") as fh:
             json.dump(public, fh, ensure_ascii=False, indent=2)
             fh.write("\n")

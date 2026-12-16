@@ -12,6 +12,7 @@ A weekly write-up that uses these scripts: [x402 weekly](https://kaneliu120.gith
 |---|---|---|
 | [`python/quote.py`](python/quote.py) | Sends an unpaid request and prints the 402 quote for every accepted network. Standard library only; signs nothing, spends nothing. | Tested against the live API |
 | [`python/compare.py`](python/compare.py) | Compares two Booking.com pulls of the same stay and prints price changes per hotel. Reads the free sample CSV or saved JSON. | Tested offline |
+| [`python/rank_repos.py`](python/rank_repos.py) | Merges GitHub repository searches, drops duplicates, ranks by stars and shows stars per day since creation. Can write a copy with public fields only. | Tested offline |
 | [`python/fetch_paid.py`](python/fetch_paid.py) | Pays with the official x402 Python SDK (`upto` on Base, with a per-payment spending cap) and saves the rows. | **Example code**, not run end-to-end against a live payment |
 
 ## Quick start: read a price for free

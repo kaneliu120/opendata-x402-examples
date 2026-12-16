@@ -1,0 +1,111 @@
+{
+  "request": {
+    "searchType": "repositories",
+    "query": "scraper language:python created:>=2026-12-09",
+    "sort": "stars",
+    "order": "desc",
+    "enrichDetails": false,
+    "maxResults": 5
+  },
+  "collectedAtUtc": "2026-12-16T01:53:57+00:00",
+  "note": "Collected by OpenData Shop from its own service. Public repository fields only.",
+  "rows": [
+    {
+      "fullName": "Kinoraaa/Kinora",
+      "description": "Películas, series, anime y TV en vivo gratis. Proveedores de streams de código abierto (MIT). https://kinora.com.co",
+      "language": "Python",
+      "stargazerCount": 10,
+      "forkCount": 5,
+      "createdAt": "2026-12-09T16:19:26Z",
+      "pushedAt": "2026-12-14T15:10:37Z",
+      "license": "NOASSERTION",
+      "topics": [
+        "hls",
+        "kinora",
+        "m3u",
+        "m3u8",
+        "scraper",
+        "scraping",
+        "streams",
+        "tmdb"
+      ],
+      "url": "https://github.com/Kinoraaa/Kinora",
+      "scrapedAt": "2026-12-16T01:54:02.455364+00:00"
+    },
+    {
+      "fullName": "Paueti24/scraper-practicas-upv",
+      "description": "Script para obtener los detalles de las ofertas de prácticas disponibles del portal del SIE de la UPV, guardándolos en un archivo de texto, listo para analizarlo con tu IA preferida.",
+      "language": "Python",
+      "stargazerCount": 5,
+      "forkCount": 0,
+      "createdAt": "2026-12-15T16:49:01Z",
+      "pushedAt": "2026-12-15T17:43:25Z",
+      "topics": [],
+      "url": "https://github.com/Paueti24/scraper-practicas-upv",
+      "scrapedAt": "2026-12-16T01:54:02.455364+00:00"
+    },
+    {
+      "fullName": "TR4CR/scraptok",
+      "description": "CLI to monitor a TikTok account's profile stats and videos as JSON, no login needed",
+      "language": "Python",
+      "stargazerCount": 4,
+      "forkCount": 0,
+      "createdAt": "2026-12-09T20:54:26Z",
+      "pushedAt": "2026-12-10T10:59:24Z",
+      "topics": [
+        "cli",
+        "curl-cffi",
+        "json",
+        "playwright",
+        "python",
+        "scraper",
+        "scraping",
+        "tiktok"
+      ],
+      "url": "https://github.com/TR4CR/scraptok",
+      "scrapedAt": "2026-12-16T01:54:02.455364+00:00"
+    },
+    {
+      "fullName": "U4RASD/auto-scraper",
+      "description": "Adaptive agentic web scraper that learns, caches, and reuses Python scraping strategies in a Docker sandbox.",
+      "language": "Python",
+      "stargazerCount": 2,
+      "forkCount": 0,
+      "createdAt": "2026-12-10T08:33:29Z",
+      "pushedAt": "2026-12-14T08:36:45Z",
+      "topics": [
+        "ai-agents",
+        "docker",
+        "llm",
+        "openrouter",
+        "playwright",
+        "python",
+        "web-scraping"
+      ],
+      "url": "https://github.com/U4RASD/auto-scraper",
+      "scrapedAt": "2026-12-16T01:54:02.455364+00:00"
+    },
+    {
+      "fullName": "xiaciyiding24/wechat-article-scraper",
+      "description": "微信公众号文章采集与知识库导出：搜狗发现、全文抓取，Markdown/Text/HTML/JSON 导出，支持去重、增量与 IMA / Dify / Obsidian 同步 · 开源 Agent Skill · 免费下载 ZIP | open-source Agent Skill · free download",
+      "language": "Python",
+      "stargazerCount": 2,
+      "forkCount": 0,
+      "createdAt": "2026-12-14T14:46:33Z",
+      "pushedAt": "2026-12-14T14:48:38Z",
+      "license": "MIT",
+      "topics": [
+        "agent-skills",
+        "ai-agent",
+        "content-automation",
+        "knowledge-base",
+        "python",
+        "web-scraping",
+        "wechat",
+        "wechat-article"
+      ],
+      "url": "https://github.com/xiaciyiding24/wechat-article-scraper",
+      "scrapedAt": "2026-12-16T01:54:02.455364+00:00"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "request": {
+    "searchType": "repositories",
+    "query": "crawler language:python created:>=2026-12-09",
+    "sort": "stars",
+    "order": "desc",
+    "enrichDetails": false,
+    "maxResults": 5
+  },
+  "collectedAtUtc": "2026-12-16T01:53:55+00:00",
+  "note": "Collected by OpenData Shop from its own service. Public repository fields only.",
+  "rows": [
+    {
+      "fullName": "gris-li/Dolon",
+      "description": "A polite, scope-aware web crawler and reconnaissance tool",
+      "language": "Python",
+      "stargazerCount": 2,
+      "forkCount": 0,
+      "createdAt": "2026-12-15T17:22:34Z",
+      "pushedAt": "2026-12-15T17:33:12Z",
+      "topics": [],
+      "url": "https://github.com/gris-li/Dolon",
+      "scrapedAt": "2026-12-16T01:53:56.336942+00:00"
+    },
+    {
+      "fullName": "Ziqing-Wu1/crawler",
+      "description": null,
+      "language": "Python",
+      "stargazerCount": 1,
+      "forkCount": 0,
+      "createdAt": "2026-12-12T05:59:40Z",
+      "pushedAt": "2026-12-14T07:07:03Z",
+      "topics": [],
+      "url": "https://github.com/Ziqing-Wu1/crawler",
+      "scrapedAt": "2026-12-16T01:53:56.336942+00:00"
+    },
+    {
+      "fullName": "wayyet/MediaCrawler",
+      "description": "MediaCrawler 本地集成分支：快手登录探针、web_topic 持久化会话、CDP 浏览器工具链补丁",
+      "language": "Python",
+      "stargazerCount": 1,
+      "forkCount": 1,
+      "createdAt": "2026-12-11T13:43:27Z",
+      "pushedAt": "2026-12-15T00:47:38Z",
+      "license": "NOASSERTION",
+      "topics": [],
+      "url": "https://github.com/wayyet/MediaCrawler",
+      "scrapedAt": "2026-12-16T01:53:56.336942+00:00"
+    },
+    {
+      "fullName": "Eternity-tzy/X-Media-Crawler",
+      "description": "A Python desktop application for searching X (Twitter) posts by keywords and downloading images and videos. Supports multiple keywords, media-only mode, previews and rate-limit handling.",
+      "language": "Python",
+      "stargazerCount": 1,
+      "forkCount": 0,
+      "createdAt": "2026-12-14T07:22:33Z",
+      "pushedAt": "2026-12-14T07:51:29Z",
+      "license": "MIT",
+      "topics": [],
+      "url": "https://github.com/Eternity-tzy/X-Media-Crawler",
+      "scrapedAt": "2026-12-16T01:53:56.336942+00:00"
+    },
+    {
+      "fullName": "jiniyu/steam-review-crawler",
+      "description": "Steam 评论采集 Skill",
+      "language": "Python",
+      "stargazerCount": 1,
+      "forkCount": 0,
+      "createdAt": "2026-12-15T14:29:40Z",
+      "pushedAt": "2026-12-15T14:31:45Z",
+      "license": "MIT",
+      "topics": [],
+      "url": "https://github.com/jiniyu/steam-review-crawler",
+      "scrapedAt": "2026-12-16T01:53:56.336942+00:00"
+    }
+  ]
+}
