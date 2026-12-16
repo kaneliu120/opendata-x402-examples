@@ -13,7 +13,7 @@ A weekly write-up that uses these scripts: [x402 weekly](https://kaneliu120.gith
 | [`python/quote.py`](python/quote.py) | Sends an unpaid request and prints the 402 quote for every accepted network. Standard library only; signs nothing, spends nothing. | Tested against the live API |
 | [`python/compare.py`](python/compare.py) | Compares two Booking.com pulls of the same stay and prints price changes per hotel. Reads the free sample CSV or saved JSON. | Tested offline |
 | [`python/rank_repos.py`](python/rank_repos.py) | Merges GitHub repository searches, drops duplicates, ranks by stars and shows stars per day since creation. Can write a copy with public fields only. | Tested offline |
-| [`python/fetch_paid.py`](python/fetch_paid.py) | Pays with the official x402 Python SDK (`upto` on Base, with a per-payment spending cap) and saves the rows. | **Example code**, not run end-to-end against a live payment |
+| [`python/fetch_paid.py`](python/fetch_paid.py) | Pays with the official x402 Python SDK (`upto` on Base, with a per-payment spending cap) and saves the rows. `--quote-only` stops at the price. | Same SDK calls paid live on 2026-12-16 (x402 2.31, week 51 data) |
 
 ## Quick start: read a price for free
 
@@ -41,6 +41,10 @@ python3 python/fetch_paid.py booking-com search '{"destination": "Paris", "maxRe
 ```
 
 The SDK refuses to sign any single payment above `--max-usd`.
+
+- `requirements.txt` installs `x402[httpx,evm,extensions]`: the `upto` scheme needs the extensions extra.
+- A new wallet needs no Permit2 approval and no ETH: the script signs with `EthAccountSignerWithRPC`, which reads the chain (`--rpc-url`, default `https://mainnet.base.org`) so the SDK can sign the gasless EIP-2612 permit the server offers for the quoted amount.
+- Add `--quote-only` to print the 402 price and stop; nothing is signed and no key is needed.
 
 ## Where to find endpoints
 
